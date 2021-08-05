@@ -4,7 +4,7 @@
 * Inventory Update Page - Evan
 * Product Page (with cart) - Milan
 * Transaction Page - Jawad
-* Purchase page link to receipt?
+
 ## Testing For Pages ( 2-3 hours)
 
 ## Object Manipulation (2-3 hours)

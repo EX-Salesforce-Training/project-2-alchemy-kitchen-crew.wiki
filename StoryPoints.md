@@ -1,9 +1,9 @@
 # Project Total Hours Estimated: ~27 hours
 
 ## New Aura Pages  (6-7? hours each page/team member) 
-* Inventory Update Page
-* Product Page (with cart)
-* Transaction Page
+* Inventory Update Page - Evan
+* Product Page (with cart) - Milan
+* Transaction Page - Jawad
 * Purchase page link to receipt?
 ## Testing For Pages ( 2-3 hours)
 

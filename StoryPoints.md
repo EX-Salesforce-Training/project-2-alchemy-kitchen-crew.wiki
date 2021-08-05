@@ -1,4 +1,4 @@
-# Project Total Hours Estimated: ~25 hours
+# Project Total Hours Estimated: ~27 hours
 
 ## New Aura Pages  (6-7? hours each page/team member) 
 * Inventory Update Page
@@ -7,6 +7,7 @@
 * Purchase page link to receipt?
 ## Testing For Pages ( 2-3 hours)
 
+## Object Manipulation (2-3 hours)
 ## Creating Dummy Data (1-2 hours)
 ## Implementing Coupons/Discounts codes For Products/putting it into transaction page (2-3 hours) 
 * Campaign idea to have a promo with discount code (1 hour)

@@ -33,3 +33,7 @@ Did a lot of reviewing for the ADM certification. He's taking it today; good luc
 ## Evan - 
 
 Did the ADM Certification test yesterday and passed! Congrats! One roadblock: couldn't display my cert on trailhead. He sent a support ticket to trailhead.
+
+## Jawad -
+
+Studying the ADM Certification. Learned Aura components yesterday. Overall no roadblocks.

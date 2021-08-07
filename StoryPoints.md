@@ -1,11 +1,11 @@
-# Project Total Hours Estimated: ~27 hours
+# Project Total Hours Estimated: ~32 hours
 
 ## New Aura Pages  (6-7? hours each page/team member) 
 * Inventory Update Page - Evan
 * Product Page (with cart) - Milan
 * Transaction Page - Jawad
 
-## Existing Visualforce Pages -> Aura Single Page App (SPA)
+## Existing Visualforce Pages -> Aura Single Page App (6-7? hours each page/team member) 
 * Customer Purchase Page
 * Receipt Page
 * Transaction Page

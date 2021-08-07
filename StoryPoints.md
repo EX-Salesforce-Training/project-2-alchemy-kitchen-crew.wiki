@@ -5,7 +5,7 @@
 * Product Page (with cart) - Milan
 * Transaction Page - Jawad
 
-## Existing Visualforce Pages -> Aura Single Page App (6-7? hours each page/team member) 
+## Visualforce -> Aura Single Page App (6-7? hours each page/team member) 
 * Customer Purchase Page
 * Receipt Page
 * Transaction Page

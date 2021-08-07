@@ -5,6 +5,12 @@
 * Product Page (with cart) - Milan
 * Transaction Page - Jawad
 
+## Existing Visualforce Pages -> Aura Single Page App (SPA)
+* Customer Purchase Page
+* Receipt Page
+* Transaction Page
+* Supplier Page
+
 ## Testing For Pages ( 2-3 hours)
 
 ## Object Manipulation (2-3 hours)

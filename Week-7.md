@@ -4,6 +4,8 @@
 
 Overall looked over Aura components carefully. No roadblocks.
 
+Worked on deploying P2 code and successfully pushed to team repo.
+
 ## Milan -
 
 Practiced Aura components. No roadblocks.

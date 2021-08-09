@@ -2,9 +2,9 @@
 
 ## Evan -
 
-Overall looked over Aura components carefully. No roadblocks.
-
 Worked on deploying P2 code and successfully pushed to team repo.
+
+Studied over Aura components on Trailhead starting from the basics. No roadblocks.
 
 ## Milan -
 

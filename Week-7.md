@@ -27,4 +27,4 @@ Figured out Github problems with the transferred teams repo. Studied PD1 materia
 
 ## Jawad -
 
-Mainly went over Aura Components. Looked over a few ADM materials for retake.
+Mainly went over Aura Components. Looked over a few ADM materials for retake. No roadblocks

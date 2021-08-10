@@ -8,7 +8,6 @@
 ## Visualforce -> Aura Single Page App (6-7? hours each page/team member) 
 * Customer Purchase Page
 * Receipt Page
-* Transaction Page
 * Supplier Page
 
 ## Testing For Pages ( 2-3 hours)

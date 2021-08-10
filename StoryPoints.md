@@ -5,10 +5,10 @@
 * Product Page (with cart) - Milan
 * Transaction Page - Jawad
 
-## Visualforce -> Aura Single Page App (6-7? hours each page/team member) 
-* Customer Purchase Page
-* Receipt Page
-* Supplier Page
+## Visualforce feature-> Aura Component (6-7? hours each page/team member) 
+* Customer Purchase Page - Jawad
+* Receipt Page - Milan
+* Supplier Page - Evan
 
 ## Testing For Pages ( 2-3 hours)
 

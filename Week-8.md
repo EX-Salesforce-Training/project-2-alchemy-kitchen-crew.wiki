@@ -24,4 +24,4 @@ Was able to finish a component Supplier and started to work on the next componen
 
 ## Jawad -
 
-Getting logic out of the way through the Customer Purchase Page. Starting focusing on next feature for the Shopping Dead. Had one roadblock where I' struggling on passing the variable saved on apex to the aura component.
+Getting logic out of the way through the Customer Purchase Page. Starting focusing on next feature for the Shopping Dead. Had one roadblock where I'm struggling on passing the variable saved on apex to the aura component.

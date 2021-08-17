@@ -11,3 +11,17 @@ Worked on the Project over the weekend. Worked on the Cart Page. Figured out how
 ## Jawad -
 
 Worked on the Project over the weekend. Had a roadblock with Customer Purchase Page getting record data. In late of night I realized that I can use LDS and will continue with that until I have another potential roadblock.
+
+# 8/17/21
+
+## Milan -
+
+Got a lot done yesterday. Made a checkout button and more features for the product page. Has to finish up testing. Overall no roadblocks.
+
+## Evan -
+
+Was able to finish a component Supplier and started to work on the next component. Overall no roadblocks.
+
+## Jawad -
+
+Getting logic out of the way through the Customer Purchase Page. Starting focusing on next feature for the Shopping Dead. Had one roadblock where I' struggling on passing the variable saved on apex to the aura component.

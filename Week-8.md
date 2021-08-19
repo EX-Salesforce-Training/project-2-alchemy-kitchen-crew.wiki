@@ -12,6 +12,8 @@ Worked on the Project over the weekend. Worked on the Cart Page. Figured out how
 
 Worked on the Project over the weekend. Had a roadblock with Customer Purchase Page getting record data. In late of night I realized that I can use LDS and will continue with that until I have another potential roadblock.
 
+
+
 # 8/17/21
 
 ## Milan -
@@ -25,3 +27,36 @@ Was able to finish a component Supplier and started to work on the next componen
 ## Jawad -
 
 Getting logic out of the way through the Customer Purchase Page. Starting focusing on next feature for the Shopping Dead. Had one roadblock where I'm struggling on passing the variable saved on apex to the aura component.
+
+
+
+# 8/18/21
+
+## Evan - 
+
+Finished up Supplier details. We are presenting today. No roadblocks.
+
+## Milan -
+
+Finished Transaction page and added details to the Product page.  We are presenting today. No roadblocks.
+
+## Jawad -
+
+Finished Customer Purchase Page and added Try Buy Or Die(weapons trial) page.  We are presenting today. No roadblocks.
+
+
+
+# 8/19/21
+
+## Evan - 
+
+Mainly worked on the one pager. We have to improve our aura components. Preparing for Randstad presentation. Overall no roadblocks.
+
+## Milan -
+
+Worked on the one pager. Today is the day to improve our project. Preparing for Randstad presentation. No roadblocks.
+
+## Jawad -
+
+Looked over the one pager. We're looking to improve the project. Preparing for Randstad presentation. No roadblocks.
+

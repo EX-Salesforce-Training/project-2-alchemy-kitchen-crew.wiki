@@ -60,3 +60,17 @@ Worked on the one pager. Today is the day to improve our project. Preparing for 
 
 Looked over the one pager. We're looking to improve the project. Preparing for Randstad presentation. No roadblocks.
 
+
+# 8/20/21
+
+## Evan - 
+
+Was working on a bug on the new supplier feature that he stumbled upon it. Overall no roadblocks.
+
+## Milan -
+
+Fixing up the cart section for a bug. No roadblocks overall.
+
+## Jawad -
+
+Worked on one pager. Studied a bit on ADM. Finished Try Buy or Die feature that shows a gradient of how much damage you do to the zombie.  No roadblocks.
